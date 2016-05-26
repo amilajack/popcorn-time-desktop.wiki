@@ -10,3 +10,4 @@
  - [ ] UI improvements (implementation of mockup)
  - [ ] CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] Movie download progress tracking
+ - [ ] Shortcut support
