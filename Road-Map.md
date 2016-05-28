@@ -1,5 +1,6 @@
 * Standard/MVP Features
  - [ ] Search movies
+ - [ ] Add initial tests
  - [ ] Save scroll state on back
  - [ ] Perf improvements (GC images to save memory)
  - [ ] Movies api (MetadataAdapter) caching support (probably with localForage or sqlite)
