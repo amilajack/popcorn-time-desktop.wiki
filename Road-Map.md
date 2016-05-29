@@ -12,3 +12,4 @@
  - [ ] CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] Movie download progress tracking
  - [ ] Shortcut support
+ - [ ] TV series
