@@ -9,7 +9,7 @@
 * Planned features
  - [ ] Automatic updates with Squirrel
  - [ ] API movie 'sort by'
- - [ ] Filter 'genres'
+ - [ ] Filter by 'genres'
  - [ ] UI improvements (implementation of mockup)
  - [ ] CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] Movie download progress tracking
