@@ -1,0 +1,3 @@
+![Adapter Architecture](https://raw.githubusercontent.com/amilajack/popcorn-desktop-experimental/master/images/architecture-explaination.jpg)
+
+The project uses an Adapter architecture to simplify the retrieval of torrents and movies. Movies and torrents are fetched independently. Providers are responsible for 'providing' torrents, movies, and other data. Generally, these are API's for a website. Providers 'provide' content to Adapters, which conform the data returned from the providers and return a single array of results.
