@@ -1,4 +1,4 @@
-* Standard/MVP Features
+* Standard Features
  - [ ] Search movies
  - [ ] Add initial tests
  - [ ] Save scroll state on back
