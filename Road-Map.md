@@ -1,17 +1,17 @@
 * Standard Features
  - [x] Search movies
  - [x] Add initial tests
- - [ ] Save scroll state on back
- - [ ] Perf improvements (GC images to save memory)
- - [ ] Movies api (MetadataAdapter) caching support (probably with localForage or sqlite)
- - [ ] Transition to immutability
+ - [ ] Save 'movies' state on navigating back
+ - [ ] TV series support
 
 * Planned features
  - [ ] Automatic updates with Squirrel
  - [ ] API movie 'sort by'
  - [ ] Filter by 'genres'
- - [ ] UI improvements (implementation of mockup)
+ - [ ] UI improvements (implementation of mockups)
+ - [ ] Transition to immutability
  - [ ] CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] Movie download progress tracking
  - [ ] Shortcut support
- - [ ] TV series
+ - [ ] Perf improvements (GC images to save memory)
+ - [ ] Movies api (MetadataAdapter) caching support (probably with localForage or sqlite)
