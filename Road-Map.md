@@ -1,7 +1,7 @@
 * Standard Features
  - [x] Search movies
  - [x] Add initial tests
- - [ ] Save 'movies' state on navigating back
+ - [ ] Save 'movies' state on navigating from movie to movie list
  - [ ] TV series support
 
 * Planned features
