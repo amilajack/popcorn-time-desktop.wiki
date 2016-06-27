@@ -23,7 +23,7 @@ ExampleTorrentProvider.provide(imdbId)
 //   },
 //   ...
 // ]
-
+```
 
 Extensive details that are specific to a provider can be provided as a second argument:
 
