@@ -45,10 +45,8 @@ ExampleTorrentProvider.provide(imdbId, {
 
 ## Metatdata Providers
 ```js
-```js
 ExampleTorrentProvider.provide(imdbId, {
  searchQuery: 'harry potter and the half...', // Example of a custom query paramater
  ...otherCustomOptions
 })
-```
 ```
