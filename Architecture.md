@@ -45,8 +45,33 @@ ExampleTorrentProvider.provide(imdbId, {
 
 ## Metatdata Providers
 ```js
-ExampleTorrentProvider.provide(imdbId, {
- searchQuery: 'harry potter and the half...', // Example of a custom query paramater
- ...otherCustomOptions
-})
+ExampleMetadataProvider.provide(imdbId)
+
+// {
+//   title: <string>,
+//   year: <number>,
+//   imdbId: <string>,
+//   id: <string>, A general id that is not specific to movies. Reserved for future use
+//   summary: <string>,
+//   genres: <array>,
+//   runtime: {
+//      full: <number>,
+//      hours: <number>,
+//      minutes: <number>
+//   },
+//   trailer: <string>, A link to the trailer of the movie
+//   rating: <number>, 1 - 5, round to 1 decimal place || <string> n/a
+//   images: {
+//     fanart: {
+//        full: <string>
+//        medium: <string>
+//        thumb: <string>
+//     },
+//     poster: {
+//        full: <string>
+//        medium: <string>
+//        thumb: <string>
+//     },
+//   }
+// }
 ```
