@@ -5,7 +5,7 @@
  - [ ] TV Show integration
 
 * Planned features
- - [ ] API movie 'sort by'
+ - [ ] API 'sort by', 'filter' methods
  - [ ] API 'registration' support
  - [ ] API (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] Automatic updates with Squirrel
