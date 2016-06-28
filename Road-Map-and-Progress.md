@@ -5,8 +5,10 @@
  - [ ] TV Show integration
 
 * Planned features
- - [ ] Automatic updates with Squirrel
  - [ ] API movie 'sort by'
+ - [ ] API 'registration' support
+ - [ ] API (MetadataAdapter) caching support (probably with localForage or sqlite)
+ - [ ] Automatic updates with Squirrel
  - [ ] Filter by 'genres'
  - [ ] UI improvements (implementation of mockups)
  - [ ] Transition to immutability
@@ -14,4 +16,3 @@
  - [ ] Movie download progress tracking
  - [ ] Shortcut support
  - [ ] Perf improvements (GC images to save memory)
- - [ ] Movies api (MetadataAdapter) caching support (probably with localForage or sqlite)
