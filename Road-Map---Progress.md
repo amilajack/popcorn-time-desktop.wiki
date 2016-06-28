@@ -1,8 +1,8 @@
 * Standard Features
  - [x] Search movies
  - [x] Add initial tests
- - [ ] Save 'movies' state on navigating from movie to movie list
- - [ ] TV series support
+ - [x] TV shows metadata and torrents API support
+ - [ ] TV Show integration
 
 * Planned features
  - [ ] Automatic updates with Squirrel
