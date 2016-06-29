@@ -9,6 +9,7 @@
  - [ ] API: 'registration' support
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
+ - [ ] API: Translation
  - [ ] Automatic updates with Squirrel
  - [ ] Dev: Transition to immutability
  - [ ] Movie download progress tracking
