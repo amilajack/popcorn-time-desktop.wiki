@@ -1,6 +1,6 @@
 * Standard Features
- - [x] Search movies
- - [x] Add initial tests
+ - [x] Feature: Search movies
+ - [x] Dev: Add initial tests
  - [x] API: Metadata and torrents for Movies and TV shows
  - [ ] UI: TV Show integration
 
@@ -10,10 +10,13 @@
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] API: Translation
- - [ ] Automatic updates with Squirrel
+ - [ ] Feature: Automatic updates with Squirrel
+ - [ ] Feature: Movie download progress tracking
  - [ ] Dev: Transition to immutability
- - [ ] Movie download progress tracking
+ - [ ] Dev: Migrate to npm scripts from gulp
+ - [ ] Dev: Migrate bower dependencies to npm
  - [ ] Shortcut support
- - [ ] Perf improvements (GC images to save memory)
+ - [ ] Perf: GC images to save memory
+ - [ ] Perf: Minimize react re-renders (using why-did-you-update)
  - [ ] UI: CC support
  - [ ] UI: styling, implementation of mockups
