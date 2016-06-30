@@ -15,7 +15,7 @@
  - [ ] Dev: Transition to immutability
  - [ ] Dev: Migrate to npm scripts from gulp
  - [ ] Dev: Migrate bower dependencies to npm
- - [ ] Shortcut support
+ - [ ] Feature: Shortcut support
  - [ ] Perf: GC images to save memory
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
  - [ ] UI: CC support
