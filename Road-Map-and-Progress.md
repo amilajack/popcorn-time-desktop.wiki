@@ -2,6 +2,7 @@
  - [x] Feature: Search movies
  - [x] Dev: Add initial tests
  - [x] API: Metadata and torrents for Movies and TV shows
+ - [x] API: Use episode title to improve torrent search results
  - [ ] UI: TV Show integration
 
 * Planned features
