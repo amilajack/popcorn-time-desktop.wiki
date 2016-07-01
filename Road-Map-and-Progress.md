@@ -1,12 +1,12 @@
-* Standard Features
+* Standard/MVP Features
  - [x] Feature: Search movies
  - [x] Dev: Add initial tests
  - [x] API: Metadata and torrents for Movies and TV shows
- - [ ] API: Benchmark torrent stream speed
  - [ ] UI: TV Show integration
 
 * Planned features
  - [ ] API: 'sort by', 'filter' methods
+ - [ ] API: Benchmark torrent stream speed
  - [ ] API: 'registration' support
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
