@@ -2,10 +2,11 @@
  - [x] Feature: Search movies
  - [x] Dev: Add initial tests
  - [x] API: Metadata and torrents for Movies and TV shows
- - [ ] API: Use episode title to improve torrent search results and increase seeds count
- - [ ] UI: TV Show integration
+ - [x] API: Use episode title to improve torrent search results and increase seeds count
+ - [x] UI: TV Show integration
 
 * Planned features/implementations/migrations
+ - [ ] API: Query Season torrents and play individual episodes for increased torrent seeders
  - [ ] API: 'sort by', 'filter' methods
  - [ ] API: Benchmark torrent stream speed
  - [ ] API: 'registration' support
