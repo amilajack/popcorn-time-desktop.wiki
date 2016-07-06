@@ -1,4 +1,4 @@
-* Standard/MVP Features
+* **Release 0.0.2-alpha**: Standard/MVP Features
  - [x] Feature: Search movies
  - [x] Dev: Add initial tests
  - [x] API: Metadata and torrents for Movies and TV shows
@@ -20,6 +20,7 @@
  - [ ] Dev: Migrate to npm scripts from gulp
  - [ ] Dev: Migrate bower dependencies to npm
  - [ ] Dev: Migrate to Webpack 2
+ - [ ] Dev: Migrate to WebTorrent form peerflix
  - [ ] Feature: Shortcut support
  - [ ] Perf: GC images to save memory
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
