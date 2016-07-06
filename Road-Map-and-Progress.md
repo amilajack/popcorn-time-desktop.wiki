@@ -14,6 +14,7 @@
  - [ ] API: Translation
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Movie download progress tracking
+ - [ ] Feature: Build-in VPN
  - [ ] Dev: Transition to immutability
  - [ ] Dev: Migrate to npm scripts from gulp
  - [ ] Dev: Migrate bower dependencies to npm
