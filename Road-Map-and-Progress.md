@@ -5,7 +5,7 @@
  - [ ] API: Use episode title to improve torrent search results and increase seeds count
  - [ ] UI: TV Show integration
 
-* Planned features
+* Planned features/implementations/migrations
  - [ ] API: 'sort by', 'filter' methods
  - [ ] API: Benchmark torrent stream speed
  - [ ] API: 'registration' support
@@ -17,6 +17,7 @@
  - [ ] Dev: Transition to immutability
  - [ ] Dev: Migrate to npm scripts from gulp
  - [ ] Dev: Migrate bower dependencies to npm
+ - [ ] Dev: Migrate to Webpack 2
  - [ ] Feature: Shortcut support
  - [ ] Perf: GC images to save memory
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
