@@ -5,25 +5,29 @@
  - [x] API: Use episode title to improve torrent search results and increase seeds count
  - [x] UI: TV Show integration
 
-* Planned features/implementations/migrations
+* **Release 0.0.3-alpha**: Improved Stability
  - [ ] API: Query Season torrents and play individual episodes for increased torrent seeders
+ - [ ] Dev: Migrate to WebTorrent form peerflix for faster torrent metadata retrieval
+ - [ ] Feature: Warn user if seeders count is low
+
+* Planned features/implementations/migrations
  - [ ] API: 'sort by', 'filter' methods
  - [ ] API: Benchmark torrent stream speed
  - [ ] API: 'registration' support
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] API: Translation
- - [ ] Feature: Automatic updates with Squirrel
- - [ ] Feature: Movie download progress tracking
- - [ ] Feature: Build-in VPN
  - [ ] Dev: Transition to immutability
  - [ ] Dev: Migrate to npm scripts from gulp
  - [ ] Dev: Migrate bower dependencies to npm
  - [ ] Dev: Migrate to Webpack 2
  - [ ] Dev: Drop dependency for babel-preset-es2015, restrict to node 6+
- - [ ] Dev: Migrate to WebTorrent form peerflix for faster torrent metadata retrieval
  - [ ] Dev: Visual regression testing
- - [ ] Feature: Shortcut support
+ - [ ] Feature: Automatic updates with Squirrel
+ - [ ] Feature: Movie download progress tracking
+ - [ ] Feature: Build-in VPN
+ - [ ] Feature: Keyboard Shortcut support
+ - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: GC images to save memory
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
  - [ ] UI: CC support
