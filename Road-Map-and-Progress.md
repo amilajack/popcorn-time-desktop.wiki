@@ -13,7 +13,7 @@
 * Planned features/implementations/migrations
  - [ ] API: 'sort by', 'filter' methods
  - [ ] API: Benchmark torrent stream speed
- - [ ] API: Provider 'registration' support, `provdes = ['movies', 'shows']`
+ - [ ] API: Provider 'registration' support, `provides = ['movies', 'shows']`
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] API: Translation
