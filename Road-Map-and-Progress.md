@@ -22,6 +22,7 @@
  - [ ] Dev: Migrate to Webpack 2
  - [ ] Dev: Drop dependency for babel-preset-es2015, restrict to node 6+
  - [ ] Dev: Migrate to WebTorrent form peerflix for faster torrent metadata retrieval
+ - [ ] Dev: Visual regression testing
  - [ ] Feature: Shortcut support
  - [ ] Perf: GC images to save memory
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
