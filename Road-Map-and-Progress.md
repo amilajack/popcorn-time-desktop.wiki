@@ -1,11 +1,11 @@
-* **Release 0.0.2-alpha**: Standard/MVP Features
+* Release 0.0.2-alpha: Standard/MVP Features
  - [x] Feature: Search movies
  - [x] Dev: Add initial tests
  - [x] API: Metadata and torrents for Movies and TV shows
  - [x] API: Use episode title to improve torrent search results and increase seeds count
  - [x] UI: TV Show integration
 
-* **Release 0.0.3-alpha**: Improved Stability
+* **==Release 0.0.3-alpha==**: Improved Stability
  - [ ] API: Query Season torrents and play individual episodes for increased torrent seeders
  - [ ] Dev: Migrate to WebTorrent form peerflix for faster torrent metadata retrieval
  - [ ] Feature: Warn user if seeders count is low
