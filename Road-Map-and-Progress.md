@@ -8,7 +8,7 @@
 * **==Release 0.0.3-alpha==**: Improved Stability
  - [ ] API: Query Season torrents and play individual episodes for increased torrent seeders
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
- - [ ] Dev: Migrate to WebChimera from plyr to support additional movie formats
+ - [ ] Dev: Migrate to WebChimera from plyr to support additional video formats
  - [ ] Feature: Warn user if seeders count is low
 
 * Planned features/implementations/migrations
