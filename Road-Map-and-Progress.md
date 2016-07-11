@@ -16,6 +16,7 @@
  - [ ] API: Benchmark torrent stream speed
  - [ ] API: Provider 'registration' support, `provides = ['movies', 'shows']`
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
+ - [ ] API: Use remote option. Allow api results to be fetched from api server instead of locally
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] API: Translation
  - [ ] Dev: Transition to immutability
