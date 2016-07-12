@@ -18,6 +18,7 @@
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: Use remote option. Allow api results to be fetched from api server instead of locally
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
+ - [ ] API: Support for Anime
  - [ ] API: Translation
  - [ ] Dev: Transition to immutability
  - [ ] Dev: Migrate to npm scripts from gulp
