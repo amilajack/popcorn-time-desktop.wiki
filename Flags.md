@@ -4,4 +4,4 @@ Experimental features can be enabled through env variables. The [.env.example](h
 
 
 ## Enabling features
-To enable features, simply `cp .env.example .env` and change the values as you see fit.
+Env vars can be read from a `.env` file in the root of the project directory. To enable features, simply `cp .env.example .env` and change the values as you see fit.
