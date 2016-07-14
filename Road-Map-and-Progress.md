@@ -10,6 +10,7 @@
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
  - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
  - [x] Feature: Warn user if seeders count is low
+ - [ ] Stabilize WebChimera, provide proper fallback methods, progress, buffering loading
  - [ ] Feature: Filter torrent with low seeder count
 
 * Planned features/implementations/migrations
