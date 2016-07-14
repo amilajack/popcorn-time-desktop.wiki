@@ -9,7 +9,8 @@
  - [ ] API: Query Season torrents and play individual episodes for increased torrent seeders
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
  - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
- - [ ] Feature: Warn user if seeders count is low
+ - [x] Feature: Warn user if seeders count is low
+ - [ ] Feature: Filter torrent with low seeder count
 
 * Planned features/implementations/migrations
  - [ ] API: 'sort by', 'filter' methods
