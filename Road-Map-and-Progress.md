@@ -8,7 +8,7 @@
 * **==Release 0.0.3-alpha==**: Improved Stability
  - [ ] API: Query Season torrents and play individual episodes for increased torrent seeders
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
- - [ ] Dev: Add support for .mlv and other video formats using WebChimera
+ - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
  - [ ] Feature: Warn user if seeders count is low
 
 * Planned features/implementations/migrations
@@ -26,6 +26,7 @@
  - [ ] Dev: Migrate to Webpack 2
  - [ ] Dev: Drop dependency for babel-preset-es2015, restrict to node 6+
  - [ ] Dev: Visual regression testing
+ - [ ] Dev: WebChimera support for Linux
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Movie download progress tracking
  - [ ] Feature: Build-in VPN
