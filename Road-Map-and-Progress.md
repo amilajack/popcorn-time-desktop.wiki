@@ -7,7 +7,7 @@
 
 * **==Release 0.0.3-alpha==**: Improve Vide Playback Stability
  - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
- - [ ] API: Add `supported` attributes to torrents, given an array of supported video codecs
+ - [ ] API: Filter torrents when given an array of supported video codecs
  - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
  - [ ] Dev: Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
  - [x] Feature: Warn user if seeders count is low
