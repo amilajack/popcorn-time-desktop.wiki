@@ -13,7 +13,7 @@
  - [x] Feature: Warn user if seeders count is low
 
 * Release 0.0.4-alpha: Improve torrent speed
- - [ ] Featrure: Query Season torrents and play individual episodes for increased torrent seeders (HUGE seeder count win)
+ - [ ] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
  - [ ] Feature: Filter torrent with low seeder count
 
 * Planned features/implementations/migrations
