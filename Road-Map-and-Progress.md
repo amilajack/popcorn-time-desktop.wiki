@@ -8,8 +8,8 @@
 * **==Release 0.0.3-alpha==**: Improve Vide Playback Stability
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
  - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
+ - [ ] Dev: Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
  - [x] Feature: Warn user if seeders count is low
- - [ ] Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
 
 * Release 0.0.4-alpha: Improve torrent speed
  - [ ] API: Query Season torrents and play individual episodes for increased torrent seeders
