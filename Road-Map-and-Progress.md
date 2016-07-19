@@ -30,7 +30,7 @@
  - [ ] Dev: Migrate to npm scripts from gulp
  - [ ] Dev: Migrate bower dependencies to npm
  - [ ] Dev: Migrate to Webpack 2
- - [ ] Dev: Drop dependency for babel-preset-es2015, restrict to node 6+
+ - [ ] Dev: Drop dependency for babel-preset-es2015, restrict to node 6+, migrate to preact
  - [ ] Dev: Visual regression testing
  - [ ] Dev: WebChimera support for Linux
  - [ ] Feature: Automatic updates with Squirrel
