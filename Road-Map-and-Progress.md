@@ -9,7 +9,6 @@
  - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
  - [x] API: Add season summary to MetadataAdapter
  - [ ] API: Set a timeout for TorrentProviders, should fail if they exceed the timeout
- - [ ] API: Refactor torrent filtering when given an array of supported video codecs
  - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
  - [ ] Dev: Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
  - [x] Feature: Warn user if seeders count is low
