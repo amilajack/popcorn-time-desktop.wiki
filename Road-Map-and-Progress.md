@@ -8,12 +8,12 @@
 ##**Release 0.0.3-alpha**: Improve Video Playback Stability
  - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
  - [x] API: Add season summary to MetadataAdapter
- - [ ] API: Set a timeout for TorrentProviders, should fail if they exceed the timeout
  - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
  - [ ] Dev: Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
  - [x] Feature: Warn user if seeders count is low
 
 ##**Release 0.0.4-alpha**: Improve torrent speed
+ - [ ] API: Set a timeout for TorrentProviders, should fail if they exceed the timeout
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
  - [ ] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
  - [ ] Feature: Filter torrent with low seeder count
