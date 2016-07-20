@@ -1,11 +1,11 @@
-* Release 0.0.2-alpha: Standard/MVP Features
+##**Release 0.0.2-alpha**: Standard/MVP Features
  - [x] Feature: Search movies
  - [x] Dev: Add initial tests
  - [x] API: Metadata and torrents for Movies and TV shows
  - [x] API: Use episode title to improve torrent search results and increase seeds count
  - [x] UI: TV Show integration
 
-* ##**Release 0.0.3-alpha**: Improve Vide Playback Stability
+##**Release 0.0.3-alpha**: Improve Vide Playback Stability
  - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
  - [x] API: Add season summary to MetadataAdapter
  - [ ] API: Set a timeout for TorrentProviders, should fail if they exceed the timeout
@@ -14,12 +14,12 @@
  - [ ] Dev: Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
  - [x] Feature: Warn user if seeders count is low
 
-* Release 0.0.4-alpha: Improve torrent speed
+##**Release 0.0.4-alpha**: Improve torrent speed
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
  - [ ] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
  - [ ] Feature: Filter torrent with low seeder count
 
-* Planned features/implementations/migrations
+##**Planned features/implementations/migrations**
  - [ ] API: 'sort by', 'filter' methods
  - [ ] API: Benchmark torrent stream speed
  - [ ] API: Provider 'registration' support, `provides = ['movies', 'shows']`
