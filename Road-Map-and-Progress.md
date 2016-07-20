@@ -16,6 +16,7 @@
  - [ ] API: Set a timeout for TorrentProviders, should fail if they exceed the timeout
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
  - [ ] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
+ - [ ] Feature: Get network speed, download speed, other diagnostic information, display to user
  - [ ] Feature: Filter torrent with low seeder count
 
 ##**Planned features/implementations/migrations**
