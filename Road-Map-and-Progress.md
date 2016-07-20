@@ -7,6 +7,7 @@
 
 * **==Release 0.0.3-alpha==**: Improve Vide Playback Stability
  - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
+ - [x] API: Add season summary to MetadataAdapter
  - [ ] API: Set a timeout for TorrentProviders, should fail if they exceed the timeout
  - [ ] API: Refactor torrent filtering when given an array of supported video codecs
  - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
