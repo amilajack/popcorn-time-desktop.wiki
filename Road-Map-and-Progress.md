@@ -5,7 +5,7 @@
  - [x] API: Use episode title to improve torrent search results and increase seeds count
  - [x] UI: TV Show integration
 
-##**Release 0.0.3-alpha**: Improve Vide Playback Stability
+##**Release 0.0.3-alpha**: Improve Video Playback Stability
  - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
  - [x] API: Add season summary to MetadataAdapter
  - [ ] API: Set a timeout for TorrentProviders, should fail if they exceed the timeout
