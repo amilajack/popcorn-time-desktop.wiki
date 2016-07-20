@@ -9,6 +9,7 @@
  - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
  - [x] API: Add season summary to MetadataAdapter
  - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
+ - [x] Dev: Add initial electron-builder support
  - [ ] Dev: Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
  - [x] Feature: Warn user if seeders count is low
 
