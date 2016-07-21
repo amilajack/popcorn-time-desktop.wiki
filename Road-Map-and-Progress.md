@@ -18,6 +18,7 @@
  - [ ] API: Get status of all Provider to notify users of endpoint downtime
  - [ ] API: Set a minimum seeder count for torrents
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
+ - [ ] Dev: Use Webpack DLL plugin to improve build times
  - [ ] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
  - [ ] Feature: Get network speed, download speed, other diagnostic information, display to user
  - [ ] Feature: Filter torrent with low seeder count
