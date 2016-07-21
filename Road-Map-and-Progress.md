@@ -14,8 +14,8 @@
  - [x] Feature: Warn user if seeders count is low
 
 ##**Release 0.0.4-alpha**: Improve torrent speed
- - [ ] API: Set a timeout for TorrentProviders, should fail if they exceed the timeout
- - [ ] API: Get status of all Provider to notify users of endpoint downtime
+ - [ ] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
+ - [ ] API: Get status of all Providers to notify users of endpoint downtime
  - [ ] API: Set a minimum seeder count for torrents
  - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
  - [ ] Dev: improve build times using `newer` build method
