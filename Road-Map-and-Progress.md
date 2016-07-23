@@ -21,6 +21,7 @@
  - [ ] Dev: Improve build times using `newer` build method
  - [ ] Dev: Screenshot testing
  - [ ] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
+ - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Feature: Get network speed, download speed, other diagnostic information, display to user
  - [ ] Feature: Filter torrent with low seeder count
 
