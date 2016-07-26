@@ -16,14 +16,12 @@
 ##**Release 0.0.4-alpha**: Improve torrent speed
  - [ ] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
  - [ ] API: Get status of all Providers to notify users of endpoint downtime
- - [ ] API: Set a minimum seeder count for torrents
- - [ ] Dev: Migrate to WebTorrent from peerflix for faster torrent metadata retrieval
  - [ ] Dev: Improve build times using `newer` build method
  - [ ] Dev: Screenshot testing
- - [ ] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
+ - [x] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
  - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Feature: Get network speed, download speed, other diagnostic information, display to user
- - [ ] Feature: Filter torrent with low seeder count
+ - [x] Feature: Filter torrents with low seeder count
 
 ##**Planned features/implementations/migrations**
  - [ ] API: 'sort by', 'filter' methods
