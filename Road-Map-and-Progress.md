@@ -22,7 +22,7 @@
  - [x] Metadata and Torrent API caching for faster responses
  - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Feature: Get network speed, download speed, other diagnostic information, display to user
- - [ ] Feature: Get torrent download speed, progress in percentage and mb,
+ - [ ] Feature: Get torrent download speed, progress in percentage and mb
  - [x] Feature: Filter torrents with low seeder count
 
 ##**Planned features/implementations/migrations**
