@@ -15,12 +15,10 @@
 
 ##**Release 0.0.4-alpha**: Improve torrent speed
  - [ ] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
- - [ ] API: Get status of all Providers to notify users of endpoint downtime
- - [ ] Dev: Improve build times using `newer` build method
+ - [ ] API: Get status of all `Providers` to notify users of endpoint downtime
  - [ ] Dev: Screenshot testing
  - [x] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
  - [x] Metadata and Torrent API caching for faster responses
- - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Feature: Get network speed, download speed, other diagnostic information, display to user
  - [ ] Feature: Get torrent download speed, progress in percentage and mb
  - [x] Feature: Filter torrents with low seeder count
@@ -40,11 +38,13 @@
  - [ ] Dev: Migrate to Webpack 2
  - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+, migrate to preact
  - [ ] Dev: Visual regression testing
+ - [ ] Dev: Improve build times using `newer` build method
  - [ ] Dev: WebChimera support for Linux
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Movie download progress tracking
  - [ ] Feature: Build-in VPN
  - [ ] Feature: Keyboard Shortcut support
+ - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: GC images to save memory
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
