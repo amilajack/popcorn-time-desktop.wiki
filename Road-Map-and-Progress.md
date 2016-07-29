@@ -1,18 +1,3 @@
-##**Release 0.0.2-alpha**: Standard/MVP Features
- - [x] Feature: Search movies
- - [x] Dev: Add initial tests
- - [x] API: Metadata and torrents for Movies and TV shows
- - [x] API: Use episode title to improve torrent search results and increase seeds count
- - [x] UI: TV Show integration
-
-##**Release 0.0.3-alpha**: Improve Video Playback Stability
- - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
- - [x] API: Add season summary to MetadataAdapter
- - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
- - [x] Dev: Add initial electron-builder support
- - [x] Dev: Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
- - [x] Feature: Warn user if seeders count is low
-
 ##**Release 0.0.4-alpha**: Improve torrent speed
  - [ ] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
  - [x] API: Get status of all `Providers` to notify users of endpoint downtime
@@ -22,6 +7,21 @@
  - [ ] Feature: Get network speed, download speed, other diagnostic information, display to user
  - [ ] Feature: Get torrent download speed, progress in percentage and mb
  - [x] Feature: Filter torrents with low seeder count
+
+##**Release 0.0.3-alpha**: Improve Video Playback Stability
+ - [x] API: Add concatenated torrent metadata (name, title, etc) as single metadata property, allow for imporved torrent hueristics
+ - [x] API: Add season summary to MetadataAdapter
+ - [x] Dev: Add support for .mlv and other video formats using WebChimera, macOS, Windows
+ - [x] Dev: Add initial electron-builder support
+ - [x] Dev: Stabilize WebChimera, provide proper fallback methods, progress and buffering loading bindings
+ - [x] Feature: Warn user if seeders count is low
+
+##**Release 0.0.2-alpha**: Standard/MVP Features
+ - [x] Feature: Search movies
+ - [x] Dev: Add initial tests
+ - [x] API: Metadata and torrents for Movies and TV shows
+ - [x] API: Use episode title to improve torrent search results and increase seeds count
+ - [x] UI: TV Show integration
 
 ##**Planned features/implementations/migrations**
  - [ ] API: 'sort by', 'filter' methods
