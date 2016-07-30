@@ -4,7 +4,7 @@
  - [ ] Dev: Screenshot testing
  - [x] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
  - [x] Metadata and Torrent API caching for faster responses
- - [ ] Feature: Get network speed, download speed, other diagnostic information
+ - [x] Feature: Get network speed, download speed, other diagnostic information
  - [ ] Feature: Get torrent download speed, progress in percentage and mb
  - [x] Feature: Filter torrents with low seeder count
 
