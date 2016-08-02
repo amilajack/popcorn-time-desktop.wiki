@@ -1,7 +1,7 @@
 ##**Release 0.0.4-alpha**: Improve torrent speed
  - [x] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
  - [x] API: Get status of all `Providers` to notify users of endpoint downtime
- - [ ] Dev: Screenshot testing
+ - [x] Dev: Screenshot testing
  - [x] Feature: Query Season torrents and play individual episodes for increased torrent seeders **(HUGE seeder count win)**
  - [x] Metadata and Torrent API caching for faster responses
  - [x] Feature: Get network speed, download speed, other diagnostic information
