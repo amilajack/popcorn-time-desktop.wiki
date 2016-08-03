@@ -1,6 +1,7 @@
 ##**Release 0.0.5-alpha**: Improve Playeback
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] Dev: Drop Webchimera support, migrate to native
+ - [ ] Dev: Parallelize mocha tests
  - [ ] Feature: Mutli-lang subtitles
  - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Perf: GC images to save memory
