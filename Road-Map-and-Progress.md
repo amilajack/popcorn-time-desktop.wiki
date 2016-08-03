@@ -44,7 +44,7 @@
  - [ ] API: Support for Anime
  - [ ] Dev: Transition to immutability
  - [ ] Dev: Migrate to Webpack 2
- - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+, migrate to preact
+ - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+
  - [ ] Dev: Improve build times using `gulp newer/gulp changed` build method
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Movie download progress tracking
@@ -52,4 +52,5 @@
  - [ ] Feature: Keyboard Shortcut support
  - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
+ - [ ] Perf: Compile to preact using webpack
  - [ ] UI: styling, implementation of mockups
