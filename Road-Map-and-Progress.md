@@ -1,4 +1,4 @@
-##**Release 0.0.5-alpha**: Improve Player
+##**Release 0.0.5-alpha**: Improve Playeback
  - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] Dev: Drop Webchimera support, migrate to native
  - [ ] Feature: Mutli-lang subtitles
