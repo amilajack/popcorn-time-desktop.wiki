@@ -1,3 +1,10 @@
+##**Release 0.0.5-alpha**: Improve Player
+ - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
+ - [ ] Dev: Drop Webchimera support, migrate to native
+ - [ ] Feature: Mutli-lang subtitles
+ - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
+ - [ ] Perf: GC images to save memory
+
 ##**Release 0.0.4-alpha**: Improve torrent speed
  - [x] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
  - [x] API: Get status of all `Providers` to notify users of endpoint downtime
@@ -34,24 +41,15 @@
  - [ ] API: Provider 'registration' support, `provides = ['movies', 'shows']`
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: Use remote option. Allow api results to be fetched from api server instead of locally
- - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [ ] API: Support for Anime
- - [ ] API: Translation
  - [ ] Dev: Transition to immutability
- - [ ] Dev: Migrate to npm scripts from gulp
- - [ ] Dev: Migrate bower dependencies to npm
  - [ ] Dev: Migrate to Webpack 2
  - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+, migrate to preact
- - [ ] Dev: Visual regression testing
- - [ ] Dev: Improve build times using `newer` build method
- - [ ] Dev: WebChimera support for Linux
+ - [ ] Dev: Improve build times using `gulp newer/gulp changed` build method
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Movie download progress tracking
  - [ ] Feature: Build-in VPN
  - [ ] Feature: Keyboard Shortcut support
- - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Feature: Application icon shortcuts on installation
- - [ ] Perf: GC images to save memory
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
- - [ ] UI: CC support
  - [ ] UI: styling, implementation of mockups
