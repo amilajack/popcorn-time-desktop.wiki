@@ -50,6 +50,7 @@
  - [ ] Feature: Movie download progress tracking
  - [ ] Feature: Build-in VPN
  - [ ] Feature: Keyboard Shortcut support
+ - [ ] Feature: Show tracking: history, recently added, recommended 
  - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
  - [ ] Perf: Compile to preact using webpack
