@@ -31,7 +31,6 @@
  - [x] UI: TV Show integration
 
 ## Future releases
-* **Release 0.0.5-alpha**: Multiple Players (Chromecast, AppleTV, DLNA, etc)
 * **Release 0.0.6-alpha**: UI Redesign
 * **Release 0.0.7-alpha**: Refactoring, Performance Improvements
 
