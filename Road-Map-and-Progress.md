@@ -1,5 +1,5 @@
 ##**Release 0.0.5-alpha**: Improve Playeback
- - [ ] API: CC support (opensubtitles, etc), SubtitleAdapter
+ - [x] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [x] Dev: Drop Webchimera support, migrate to native
  - [ ] Dev: Parallelize mocha tests
  - [ ] Feature: Mutli-lang subtitles
