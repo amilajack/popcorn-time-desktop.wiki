@@ -3,7 +3,7 @@
  - [x] Dev: Drop Webchimera support, migrate to native
  - [ ] Dev: Parallelize mocha tests
  - [ ] Feature: Mutli-lang subtitles
- - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/config.json`
+ - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Perf: GC images to save memory
 
