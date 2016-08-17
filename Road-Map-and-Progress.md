@@ -5,6 +5,7 @@
  - [ ] Feature: Mutli-lang subtitles
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [x] Feature: Downloaded content persistence
+ - [ ] Feature: Custom endpoint configuration
  - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Perf: GC images to save memory
 
