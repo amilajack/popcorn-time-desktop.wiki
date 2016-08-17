@@ -56,5 +56,5 @@
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
  - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
- - [ ] Perf: Compile to preact using webpack
+ - [ ] Perf: Compile to preact using webpack, HTML-GL
  - [ ] UI: styling, implementation of mockups
