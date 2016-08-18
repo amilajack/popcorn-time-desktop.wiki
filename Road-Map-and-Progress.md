@@ -5,7 +5,6 @@
  - [ ] Feature: Mutli-lang subtitles
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [x] Feature: Downloaded content persistence
- - [ ] Feature: Rotten tomatoes ratings
  - [ ] Feature: Custom endpoint configuration
  - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
  - [ ] Perf: GC images to save memory
@@ -55,6 +54,7 @@
  - [ ] Feature: Movie download progress tracking
  - [ ] Feature: Build-in VPN
  - [ ] Feature: Keyboard Shortcut support
+ - [ ] Feature: Rotten tomatoes ratings
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
  - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
