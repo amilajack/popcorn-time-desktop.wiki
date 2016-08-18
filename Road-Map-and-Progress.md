@@ -39,13 +39,13 @@
 * **Release 0.0.7-alpha**: Refactoring, Performance Improvements
 
 ##**Planned features/implementations/migrations**
- - [ ] API: 'sort by', 'filter' methods
- - [ ] API: Benchmark torrent stream speed
+ - [ ] API: `sort by`, `filter` methods
+ - [ ] API: Benchmark torrent download speed
  - [ ] API: Provider 'registration' support, `provides = ['movies', 'shows']`
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: Use remote option. Allow api results to be fetched from api server instead of locally
  - [ ] API: Support for Anime
- - [ ] Dev: Transition to immutability
+ - [ ] Dev: Transition to immutability, functional programming
  - [ ] Dev: Isomorphic API server, default to server
  - [ ] Dev: Migrate to Webpack 2
  - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+
@@ -58,5 +58,5 @@
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
  - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
- - [ ] Perf: Compile to preact using webpack, HTML-GL
- - [ ] UI: styling, implementation of mockups
+ - [ ] Perf: Compile to preact using webpack
+ - [ ] UI: Styling, implementation of mockup UI's
