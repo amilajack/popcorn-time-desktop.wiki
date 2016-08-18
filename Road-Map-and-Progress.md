@@ -46,6 +46,7 @@
  - [ ] API: Use remote option. Allow api results to be fetched from api server instead of locally
  - [ ] API: Support for Anime
  - [ ] Dev: Transition to immutability
+ - [ ] Dev: Isomorphic API server
  - [ ] Dev: Migrate to Webpack 2
  - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+
  - [ ] Dev: Improve build times using `gulp newer/gulp changed` build method
