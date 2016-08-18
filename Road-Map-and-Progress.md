@@ -6,7 +6,7 @@
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [x] Feature: Downloaded content persistence
  - [ ] Feature: Custom endpoint configuration
- - [ ] Feature: Support external playback methods (vlc player, dlna, chromecast, airplay)
+ - [ ] Feature: Support external playback methods (vlc, dlna, chromecast, airplay)
  - [ ] Perf: GC images to save memory
 
 ##**Release 0.0.4-alpha**: Improve torrent speed
