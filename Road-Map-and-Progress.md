@@ -2,6 +2,7 @@
  - [x] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [x] Dev: Drop Webchimera support, migrate to native
  - [ ] Dev: Parallelize mocha tests
+ - [x] Dev: Add Flow support
  - [ ] Feature: Mutli-lang subtitles
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [x] Feature: Downloaded content persistence
