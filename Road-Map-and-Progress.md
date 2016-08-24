@@ -55,7 +55,6 @@
  - [ ] Feature: Build-in VPN
  - [ ] Feature: Keyboard Shortcut support
  - [ ] Feature: Mutli-lang subtitle support
- - [ ] Feature: Rotten tomatoes ratings
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
  - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
