@@ -3,7 +3,7 @@
  - [x] Dev: Drop Webchimera support, migrate to native
  - [ ] Dev: Parallelize mocha tests
  - [x] Dev: Add Flow support
- - [x] Feature: Embedded subtitle support
+ - [x] Feature: Embedded subtitle support (behind flag)
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [x] Feature: Downloaded content persistence
  - [x] Feature: Custom endpoint configuration
