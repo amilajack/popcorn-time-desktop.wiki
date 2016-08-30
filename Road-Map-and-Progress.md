@@ -1,7 +1,6 @@
 ##**Release 0.0.5-alpha**: Improve Playback
  - [x] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [x] Dev: Drop Webchimera support, migrate to native
- - [ ] Dev: Parallelize mocha tests
  - [x] Dev: Add Flow support
  - [x] Feature: Embedded subtitle support (behind flag)
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
@@ -48,6 +47,7 @@
  - [ ] API: Support for Anime
  - [ ] Dev: Transition to immutability, functional programming
  - [ ] Dev: Migrate to Webpack 2
+ - [ ] Dev: Parallelize mocha tests
  - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+
  - [ ] Dev: Improve build times using `gulp newer/gulp changed` build method
  - [ ] Feature: Automatic updates with Squirrel
