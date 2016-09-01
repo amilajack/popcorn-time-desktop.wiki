@@ -2,12 +2,13 @@
  - [x] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [x] Dev: Drop Webchimera support, migrate to native
  - [x] Dev: Add Flow support
+ - [ ] Dev: Redux migration
  - [x] Feature: Embedded subtitle support (behind flag)
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [x] Feature: Downloaded content persistence
  - [x] Feature: Custom endpoint configuration
  - [ ] Feature: Support external playback methods (vlc, dlna, chromecast, airplay)
- - [ ] Perf: GC images to save memory
+ - [ ] Perf: Infinite scrolling performance improvements
 
 ##**Release 0.0.4-alpha**: Improve torrent speed
  - [x] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
