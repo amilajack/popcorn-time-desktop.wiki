@@ -7,7 +7,6 @@
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [x] Feature: Downloaded content persistence
  - [x] Feature: Custom endpoint configuration
- - [ ] Feature: Support external playback methods (vlc, dlna, chromecast, airplay)
  - [ ] Perf: Infinite scrolling performance improvements
 
 ##**Release 0.0.4-alpha**: Improve torrent speed
@@ -54,6 +53,7 @@
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Movie download progress tracking
  - [ ] Feature: Build-in VPN
+ - [ ] Feature: Support external playback methods (vlc, dlna, chromecast, airplay)
  - [ ] Feature: Keyboard Shortcut support
  - [ ] Feature: Mutli-lang subtitle support
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
