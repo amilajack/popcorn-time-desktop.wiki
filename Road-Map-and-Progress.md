@@ -1,10 +1,11 @@
 ##**Release 0.0.5-alpha**: Improve Playback and Dev Tooling
  - [x] API: CC support (opensubtitles, etc), SubtitleAdapter
+ - [ ] API: Favorites, Watch List, Recently Watched
  - [x] Dev: Drop Webchimera support, migrate to native
  - [x] Dev: Add initial Flow support
  - [x] Dev: Add initial Redux support
  - [x] Feature: Embedded subtitle support, **behind flag**
- - [ ] Feature: Support external playback methods, **behind flag**
+ - [x] Feature: Support external playback methods, **behind flag**
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [x] Feature: Downloaded content persistence
  - [x] Feature: Custom endpoint configuration
