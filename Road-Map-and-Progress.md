@@ -1,15 +1,14 @@
 ##**Release 0.0.5-alpha**: Improve Playback and Dev Tooling
  - [x] API: CC support (opensubtitles, etc), SubtitleAdapter
- - [ ] API: Favorites, Watch List, Recently Watched
+ - [x] API: Favorites, Watch List, Recently Watched
  - [x] Dev: Drop Webchimera support, migrate to native
  - [x] Dev: Add initial Flow support
  - [x] Dev: Add initial Redux support
  - [x] Feature: Embedded subtitle support, **behind flag**
  - [x] Feature: Support external playback methods, **behind flag**
- - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
+
  - [x] Feature: Downloaded content persistence
  - [x] Feature: Custom endpoint configuration
- - [ ] Perf: Infinite scrolling performance improvements
 
 ##**Release 0.0.4-alpha**: Improve torrent speed
  - [x] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
@@ -55,6 +54,7 @@
  - [ ] Dev: Migrate to Container/Presentational components architecture.
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Movie download progress tracking
+ - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [ ] Feature: Build-in VPN
  - [ ] Feature: Keyboard Shortcut support
  - [ ] Feature: Mutli-lang subtitle support
@@ -62,4 +62,5 @@
  - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: Minimize react re-renders (using why-did-you-update)
  - [ ] Perf: Compile to preact using webpack
+ - [ ] Perf: Infinite scrolling performance improvements
  - [ ] UI: Styling, implementation of mockup UI's
