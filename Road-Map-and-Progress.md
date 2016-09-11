@@ -6,7 +6,6 @@
  - [x] Dev: Add initial Redux support
  - [x] Feature: Embedded subtitle support, **behind flag**
  - [x] Feature: Support external playback methods, **behind flag**
-
  - [x] Feature: Downloaded content persistence
  - [x] Feature: Custom endpoint configuration
 
