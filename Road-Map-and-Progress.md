@@ -8,6 +8,7 @@
  - [x] Feature: Support external playback methods, **behind flag**
  - [x] Feature: Downloaded content persistence
  - [x] Feature: Custom endpoint configuration
+ - [x] Feature: Half-star ratings
 
 ##**Release 0.0.4-alpha**: Improve torrent speed
  - [x] API: Set a timeout for `TorrentProvider`'s, should fail and return  if they exceed the timeout
