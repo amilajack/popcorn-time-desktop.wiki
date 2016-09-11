@@ -1,3 +1,14 @@
+##**Release 0.0.6-alpha**: Redesign
+ - [ ] API: `sort by`, `filter` methods
+ - [ ] Dev: Migrate to Container/Presentational components architecture.
+ - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
+ - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
+ - [ ] Feature: Movie download progress tracking
+ - [ ] Perf: Minimize react re-renders (using why-did-you-update)
+ - [ ] Perf: Infinite scrolling performance improvements
+ - [ ] UI: Favorites, Watch List, Recently Watched sections
+ - [ ] UI: Styling, implementation of mockup UI's
+
 ##**Release 0.0.5-alpha**: Improve Playback and Dev Tooling
  - [x] API: CC support (opensubtitles, etc), SubtitleAdapter
  - [x] API: Favorites, Watch List, Recently Watched
@@ -40,27 +51,19 @@
 * **Release 0.0.7-alpha**: Refactoring, Performance Improvements
 
 ##**Planned features/implementations/migrations**
- - [ ] API: `sort by`, `filter` methods
  - [ ] API: Benchmark torrent download speed
  - [ ] API: Provider 'registration' support, `provides = ['movies', 'shows']`
  - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: Use remote option. Allow api results to be fetched from api server instead of locally, Isomorphic API server, default to remote server
  - [ ] API: Support for Anime
- - [ ] Dev: Transition to immutability, functional programming
+ - [ ] Dev: Transition to immutability, functional programming paradigms
  - [ ] Dev: Migrate to Webpack 2
  - [ ] Dev: Parallelize mocha tests
  - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+
  - [ ] Dev: Improve build times using `gulp newer/gulp changed` build method
- - [ ] Dev: Migrate to Container/Presentational components architecture.
  - [ ] Feature: Automatic updates with Squirrel
- - [ ] Feature: Movie download progress tracking
- - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [ ] Feature: Build-in VPN
  - [ ] Feature: Keyboard Shortcut support
  - [ ] Feature: Mutli-lang subtitle support
- - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
  - [ ] Feature: Application icon shortcuts on installation
- - [ ] Perf: Minimize react re-renders (using why-did-you-update)
- - [ ] Perf: Compile to preact using webpack
- - [ ] Perf: Infinite scrolling performance improvements
- - [ ] UI: Styling, implementation of mockup UI's
+ - [ ] Perf: Compile to preact using webpack alias
