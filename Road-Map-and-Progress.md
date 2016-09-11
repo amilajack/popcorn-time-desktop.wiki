@@ -1,4 +1,4 @@
-##**Release 0.0.6-alpha**: Redesign
+##**Release 0.0.6-alpha**: Redesign/MVP
  - [ ] API: `sort by`, `filter` methods
  - [ ] Dev: Migrate to Container/Presentational components architecture.
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
