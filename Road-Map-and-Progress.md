@@ -52,6 +52,7 @@
  - [ ] Dev: Parallelize mocha tests
  - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+
  - [ ] Dev: Improve build times using `gulp newer/gulp changed` build method
+ - [ ] Dev: Migrate to Container/Presentational components architecture.
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Movie download progress tracking
  - [ ] Feature: Build-in VPN
