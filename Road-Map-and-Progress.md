@@ -1,4 +1,4 @@
-##**Release 0.0.6-alpha**: Redesign/MVP
+##**Release 0.0.6-alpha**: UI Redesign/MVP
  - [ ] API: `sort by`, `filter` methods
  - [ ] Dev: Migrate to Container/Presentational components architecture.
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
@@ -47,7 +47,6 @@
  - [x] UI: TV Show integration
 
 ## Future releases
-* **Release 0.0.6-alpha**: UI Redesign
 * **Release 0.0.7-alpha**: Refactoring, Performance Improvements
 
 ##**Planned features/implementations/migrations**
