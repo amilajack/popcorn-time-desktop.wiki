@@ -1,7 +1,7 @@
 ##**Release 0.0.6-alpha**: UI Redesign/MVP
  - [ ] API: `sort by`, `filter` methods
  - [ ] Dev: Migrate to Container/Presentational components architecture.
- - [ ] Dev: Deploy releases through Travis and Appveyor Artifacts
+ - [ ] Dev: Deploy releases through Travis and Appveyor using Artifacts
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
  - [ ] Feature: Movie download progress tracking
