@@ -53,7 +53,6 @@
 ##**Planned features/implementations/migrations**
  - [ ] API: Benchmark torrent download speed
  - [ ] API: Provider 'registration' support, `provides = ['movies', 'shows']`
- - [ ] API: (MetadataAdapter) caching support (probably with localForage or sqlite)
  - [ ] API: Use remote option. Allow api results to be fetched from api server instead of locally, Isomorphic API server, default to remote server
  - [ ] API: Support for Anime
  - [ ] Dev: Transition to immutability, functional programming paradigms
