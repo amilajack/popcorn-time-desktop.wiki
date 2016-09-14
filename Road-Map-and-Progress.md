@@ -7,6 +7,7 @@
  - [ ] Feature: Movie download progress tracking
  - [ ] Perf: Minimize react re-renders (using `why-did-you-update`)
  - [ ] Perf: Infinite scrolling performance improvements
+ - [ ] UI: Add designs for 'Movie Playing' and 'Movie List', 'Movie Page' states
  - [ ] UI: Favorites, Watch List, Recently Watched sections
  - [ ] UI: Styling, implementation of mockup UI's
 
