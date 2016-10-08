@@ -4,6 +4,7 @@
  - [ ] Dev: Deploy releases through Travis and Appveyor using Artifacts
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
+ - [ ] Feature: Alert when new update available.
  - [ ] Feature: Movie download progress tracking
  - [ ] Perf: Minimize react re-renders (using `why-did-you-update`)
  - [ ] Perf: Infinite scrolling performance improvements
