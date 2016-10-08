@@ -1,5 +1,6 @@
 ##**Release 0.0.6-alpha**: UI Redesign/MVP
  - [ ] API: `sort by`, `filter` methods
+ - [ ] API: Add `themoviedb` MetadataProvider
  - [ ] Dev: Migrate to Container/Presentational components architecture.
  - [ ] Dev: Deploy releases through Travis and Appveyor using Artifacts
  - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
