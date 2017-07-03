@@ -1,14 +1,13 @@
 ## **Release 0.0.6-alpha**: UI Redesign/MVP
  - [ ] API: `sort by`, `filter` methods
- - [ ] **API: Add `themoviedb` MetadataProvider**
- - [ ] **Dev: Migrate to Container/Presentational components architecture.**
+ - [x] **API: Add `themoviedb` MetadataProvider**
+ - [x] **Dev: Migrate to Container/Presentational components architecture.**
  - [ ] Dev: Deploy releases through Travis and Appveyor using Artifacts
- - [ ] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
+ - [x] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
- - [ ] Feature: Alert when new update available.
  - [ ] Feature: Movie download progress tracking
  - [ ] Perf: Minimize react re-renders (using `why-did-you-update`)
- - [ ] Perf: Infinite scrolling performance improvements
+ - [x] Perf: Infinite scrolling performance improvements
  - [ ] UI: Add designs for 'Movie Playing' and 'Movie List', 'Movie Page' states
  - [ ] UI: Favorites, Watch List, Recently Watched
  - [ ] UI: Implementation of mockup UI's
