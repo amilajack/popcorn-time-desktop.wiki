@@ -1,16 +1,16 @@
-## **Release 0.0.6-alpha**: UI Redesign/MVP
+## **Release 0.0.7-alpha**: Personalization, Improved Metadata Support
  - [ ] API: `sort by`, `filter` methods
- - [x] **API: Add `themoviedb` MetadataProvider**
- - [x] **Dev: Migrate to Container/Presentational components architecture.**
- - [ ] Dev: Deploy releases through Travis and Appveyor using Artifacts
- - [x] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
  - [ ] Feature: Movie download progress tracking
- - [ ] Perf: Minimize react re-renders (using `why-did-you-update`)
- - [x] Perf: Infinite scrolling performance improvements
  - [ ] UI: Add designs for 'Movie Playing' and 'Movie List', 'Movie Page' states
  - [ ] UI: Favorites, Watch List, Recently Watched
  - [ ] UI: Implementation of mockup UI's
+
+## **Release 0.0.6-alpha**: UI Redesign/MVP
+ - [x] **API: Add `themoviedb` MetadataProvider**
+ - [x] **Dev: Migrate to Container/Presentational components architecture.**
+ - [x] Feature: Save preferences/App State to `~/.popcorn-time-desktop/{config, cache}.json`
+ - [x] Perf: Infinite scrolling performance improvements
 
 ## **Release 0.0.5-alpha**: Improve Playback and Dev Tooling
  - [x] API: CC support (opensubtitles, etc), SubtitleAdapter
@@ -49,22 +49,16 @@
  - [x] API: Use episode title to improve torrent search results and increase seeds count
  - [x] UI: TV Show integration
 
-## Future releases
-* **Release 0.0.7-alpha**: Refactoring, Performance Improvements
-
 ## **Planned features/implementations/migrations**
  - [ ] API: Benchmark torrent download speed
  - [ ] API: Provider 'registration' support, `provides = ['movies', 'shows']`
  - [ ] API: Use remote option. Allow api results to be fetched from api server instead of locally, Isomorphic API server, default to remote server
  - [ ] API: Support for Anime
  - [ ] Dev: Transition to immutability, functional programming paradigms
- - [ ] Dev: Migrate to Webpack 2
- - [ ] Dev: Parallelize mocha tests
- - [ ] Dev: Drop dependency for `babel-preset-es2015`, restrict to node 6+
- - [ ] Dev: Improve build times using `gulp newer/gulp changed` build method
+ - [ ] Dev: Deploy releases through Travis and Appveyor using Artifacts
  - [ ] Feature: Automatic updates with Squirrel
  - [ ] Feature: Build-in VPN
  - [ ] Feature: Keyboard Shortcut support
  - [ ] Feature: Mutli-lang subtitle support
- - [ ] Feature: Application icon shortcuts on installation
  - [ ] Perf: Compile to preact using webpack alias
+ - [ ] Perf: Minimize react re-renders (using `why-did-you-update`)
