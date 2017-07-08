@@ -1,7 +1,7 @@
 ## **Release 0.0.7-alpha**: Personalization, Improved Metadata Support
  - [ ] API: `sort by`, `filter` methods
- - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
- - [ ] Feature: Shortcut support
+ - [ ] Feature: Show tracking: recently watched, recommendations, favorites, playback percentage
+ - [x] Feature: Shortcut support
  - [ ] Fix: Show torrent providers, `seasons_complete` method
  - [ ] Feature: Movie download progress tracking
  - [ ] UI: Favorites, Watch List, Recently Watched
