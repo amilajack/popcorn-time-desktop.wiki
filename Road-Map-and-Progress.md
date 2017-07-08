@@ -1,10 +1,9 @@
 ## **Release 0.0.7-alpha**: Personalization, Improved Metadata Support
  - [ ] API: `sort by`, `filter` methods
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
+ - [ ] Feature: Shortcut support
  - [ ] Feature: Movie download progress tracking
- - [ ] UI: Add designs for 'Movie Playing' and 'Movie List', 'Movie Page' states
  - [ ] UI: Favorites, Watch List, Recently Watched
- - [ ] UI: Implementation of mockup UI's
 
 ## **Release 0.0.6-alpha**: UI Redesign/MVP
  - [x] **API: Add `themoviedb` MetadataProvider**
