@@ -2,6 +2,7 @@
  - [ ] API: `sort by`, `filter` methods
  - [ ] Feature: Show tracking: history, recently added, recommended, favorites, follow tv shows, playback percentage
  - [ ] Feature: Shortcut support
+ - [ ] Fix: Show torrent providers, `seasons_complete` method
  - [ ] Feature: Movie download progress tracking
  - [ ] UI: Favorites, Watch List, Recently Watched
 
