@@ -1,10 +1,13 @@
-## **Release 0.0.7-alpha**: Personalization, Improved Metadata Support
- - [ ] API: `sort by`, `filter` methods
- - [ ] Feature: Show tracking: recently watched, recommendations, favorites, playback percentage
- - [x] Feature: Shortcut support
+## **Release 0.0.8-alpha**: Personalization, Improved Metadata Support
  - [ ] Fix: Show torrent providers, `seasons_complete` method
  - [ ] Feature: Movie download progress tracking
  - [ ] UI: Favorites, Watch List, Recently Watched
+ - [ ] API: `sort by`, `filter` methods
+ - [ ] Feature: Show tracking: recently watched, recommendations, favorites, playback percentage
+
+## **Release 0.0.7-alpha**: Personalization, Improved Metadata Support
+ - [x] Feature: Shortcut support
+ - [x] Feature: UI Improvements
 
 ## **Release 0.0.6-alpha**: UI Redesign/MVP
  - [x] **API: Add `themoviedb` MetadataProvider**
