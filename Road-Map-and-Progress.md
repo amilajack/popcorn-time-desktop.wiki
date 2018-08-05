@@ -1,9 +1,12 @@
-## **Release 0.0.8-alpha**: Personalization, Improved Metadata Support
+## **Release 1.0.0**: Personalization, Improved Metadata Support
  - [ ] Fix: Show torrent providers, `seasons_complete` method
  - [ ] Feature: Movie download progress tracking
  - [ ] UI: Favorites, Watch List, Recently Watched
  - [ ] API: `sort by`, `filter` methods
  - [ ] Feature: Show tracking: recently watched, recommendations, favorites, playback percentage
+
+## **Release 0.0.8**: Infrastructure and Stability
+ - [x] Major infrastructural and stability enhancements
 
 ## **Release 0.0.7-alpha**: Personalization, Improved Metadata Support
  - [x] Feature: Shortcut support
