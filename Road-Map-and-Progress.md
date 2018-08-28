@@ -1,7 +1,9 @@
+## **Release 1.2.0**: Movie tracking/recommendations
+- [ ] Feature: Movie download progress tracking
+- [ ] API: `sort by`, `filter` methods
+
 ## **Release 1.1.0**: Personalization, Improved Metadata Support
- - [ ] Feature: Movie download progress tracking
- - [ ] API: `sort by`, `filter` methods
- - [ ] Feature: Show tracking: recently watched, recommendations, favorites, playback percentage
+ - [x] Feature: Show tracking: recently watched
 
 ## **Release 1.0.0**: Stability and performance improvements
  - [x] Fix: Show torrent providers, `seasons_complete` method
